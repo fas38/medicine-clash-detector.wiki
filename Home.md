@@ -1,7 +1,7 @@
 # Go  to following link for project updates -
 [Medicine Clash Detector](https://trello.com/b/7MIoTVQV)
 
-#List of AI related journals - 
+##List of AI related journals - 
 [ACM ScholarOne Manuscripts](https://mc.manuscriptcentral.com/jacm)
 
                 Computer Vision and Image Understanding - Journal - elsevier    https://www.journals.elsevier.com/computer-vision-and-image-understanding/
