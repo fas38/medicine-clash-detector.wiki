@@ -6,7 +6,7 @@
 
 [Computer Vision and Image Understanding - Journal - elsevier](https://www.journals.elsevier.com/computer-vision-and-image-understanding/)
 
-                [IEEE Xplore: IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207)
+  [IEEE Xplore: IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207)
 
                 [IEEE Xplore: IEEE Transactions on Neural Networks and Learning Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385)
 
