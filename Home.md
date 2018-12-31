@@ -1,4 +1,4 @@
-##  Go  to following link for project updates -
+#  Go  to following link for project updates -
 [Medicine Clash Detector](https://trello.com/b/7MIoTVQV)
 
 # List of AI related journals - 
